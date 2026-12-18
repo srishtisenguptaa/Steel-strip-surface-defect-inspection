@@ -1,0 +1,9 @@
+@"
+.venv/
+data/
+NEU-DET/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+"@ | Set-Content -Path .gitignore -Encoding UTF8
