@@ -14,6 +14,7 @@ Write a one-page defect guide in your own words: what each defect is, where in t
 Learn: Python/NumPy/Matplotlib, image basics (pixels, histograms, contrast), defect types and imaging/lighting basics.
 Deliverable: A data-exploration notebook and the defect guide.
 Exit check: Can you tell, just by looking, which classes will be easy and which will be confused, and explain why?
+
 Level 2: Classical baseline, no ML (1-2 weeks)
 
 Goal: See what simple image processing can and can't do.
@@ -22,6 +23,7 @@ Do: Use thresholding, filtering, edge detection, morphology, and contours to fla
 Learn: OpenCV, Otsu/adaptive thresholds, Sobel/Canny, morphological operations, simple texture features.
 Deliverable: A baseline detector plus a table of where it works and where it fails, per class.
 Exit check: Can you explain why it fails on specific defects (faint, low-contrast, texture-like) and not just that it fails?
+
 Level 3: Classification with a CNN (2-3 weeks)
 
 Goal: Learn the full deep learning workflow on the easier task (what defect is in this image).
@@ -33,6 +35,7 @@ Build the confusion matrix and inspect Grad-CAM to see what the model looks at.
 Learn: PyTorch, training loops, overfitting, augmentation, precision/recall/F1.
 Deliverable: A trained classifier, metrics per class, and a short error analysis.
 Exit check: Can you show the model is looking at the defect and not at borders or image artifacts?
+
 Level 4: Localization with YOLO (3-4 weeks), the core
 
 Goal: Find where the defects are and what type each one is.
@@ -44,6 +47,7 @@ Read the PR curves and per-class AP, then look at the failures one by one.
 Learn: Bounding box formats, IoU, NMS, mAP, backbone/neck/head, confidence thresholds, per-class metrics.
 Deliverable: A trained YOLO model, an experiment log (change, result, finding), and a comparison against Levels 2 and 3.
 Exit check: Can you explain which defects YOLO misses and why (small size, thin shape, similar classes, label quality), and what you'd try next?
+
 Level 5: Steel-specific problems (2-3 weeks)
 
 Goal: Handle what the tutorials ignore.
@@ -56,6 +60,7 @@ Second dataset: test on Severstal or GC10-DET to check how well your approach tr
 Learn: Segmentation (U-Net, Dice), OBB, tiling, anomaly detection, domain shift.
 Deliverable: A comparison table: boxes vs masks, full image vs tiles, supervised vs anomaly.
 Exit check: Can you say which approach fits which defect type and defend the choice with your own results?
+
 Level 6: Deployment and operator view (2-3 weeks)
 
 Goal: Make it behave like a plant system, where your automation background helps most.
@@ -69,5 +74,6 @@ Define alarm logic: thresholds, minimum defect size, repeated-defect rules.
 Learn: ONNX, latency and throughput, API design, alarm logic, how detections reach an HMI (REST, OPC UA).
 Deliverable: A working demo and a short design note on how it would plug into a plant.
 Exit check: Can you explain what happens when the model is slow, wrong, or the camera is dirty?
+
 Optional Level 7: Hardening
 Drift monitoring, active learning (send low-confidence cases for relabeling), a retraining workflow, and model versioning.
