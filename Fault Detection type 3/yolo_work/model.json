@@ -1,0 +1,16 @@
+{
+  "limit": 0.5,
+  "imgsz": 320,
+  "test_false_alarm_percent": 0.0,
+  "test_breakdown_found_percent": 100.0,
+  "per_video": {
+    "C28_Besaeumschere_BS_org.mp4": {
+      "false_alarm_percent": 0.0,
+      "breakdown_found_percent": 100.0
+    },
+    "C29_Besaeumschere_AS.mp4": {
+      "false_alarm_percent": 0.0,
+      "breakdown_found_percent": 100.0
+    }
+  }
+}
